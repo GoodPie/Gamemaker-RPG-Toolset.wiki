@@ -1,4 +1,4 @@
-# RPG Starter
+## RPG Starter
 
 ### What is it?
 
